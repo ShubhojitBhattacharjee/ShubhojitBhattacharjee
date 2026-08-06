@@ -1,27 +1,51 @@
 ![image](https://user-images.githubusercontent.com/20137852/131958046-a3718927-d31d-4202-b77c-fe640ed8adf2.png)
 
-I am Shubhojit Bhattacharjee with over 12 Years of diverse experience in Quality Assurance (Automation, Web Services, Manual, Product) Testing with expertise in Requirements gathering, Analysis, Design, Application Testing Quality Assurance in Investment Banking, Retail Banking, Payments and Insuarnace domains for Various clients. 
+## Hi, I'm Shubhojit Bhattacharjee 👋
 
-My core area of expertise has been to build robust Test Automation Frameworks from the scratch for large and small-scale applications.⚡
+**Senior AI Engineer · Agentic AI Systems · GenAI Test Automation Architect**
+
+15 years across quality engineering, automation, and framework design — currently building a **GenAI-driven multi-agent platform** that generates full test automation frameworks across web, API, and desktop, spanning multiple languages and tooling stacks.
+
+My focus is where agentic AI meets production engineering: multi-agent workflow design, context-aware code generation, prompt-guided output quality, and orchestration via the **Model Context Protocol (MCP)**. Underneath that sits a long record of shipping real systems in fintech, banking, insurance, payments, and media streaming. ⚡
+
+- 🔭 Designing modular LLM-agent workflows that emit architecture — structure, patterns, libraries, execution readiness — not isolated scripts
+- 🧠 Working on context preservation and generation consistency with MCP
+- 🤝 Partnering with AI/ML engineers on prompting, response tuning, and generation behaviour
+- 💬 Ask me about agentic workflows, framework architecture, or why your test suite is flaky
+
+---
+
+# Tech Stack
+
+### Agentic AI & LLM
+
+![Anthropic](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![OpenAI](https://img.shields.io/badge/LLM%20Agents-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/Prompt%20Engineering-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+Multi-agent workflow design · prompt engineering · LLM-guided code generation · context-aware generation · in-house GenAI platforms
+ 
+### Programming Languages
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Shell](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
 
-# Tech-Stack
-I have gained expert-level knowledge variety of technology stacks such as Selenium, Protractor, WebDriverIO, Katalon Studio, Puppeteer, HP's UFT with strong knowledge on languages like Java, C#.Net, JavaScript, TypeScript having expertise in TDD and BDD tools like TestNG, Cucumber, Jasmine, Mocha, and Jest.
-
-
-My experiences helped me solve complex problems in Software Testing - making me passionate about using my skills to improve the quality of the Application Under Test. 
-
-###### Test Automation Frameworks
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+### Automation & Test Frameworks
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![Appium](https://img.shields.io/badge/Appium-EE376D?style=for-the-badge&logo=appium&logoColor=white)
+![WebdriverIO](https://img.shields.io/badge/WebdriverIO-EA5906?style=for-the-badge&logo=webdriverio&logoColor=white)
 ![Robot Framework](https://img.shields.io/badge/Robot%20Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white)
+![Appium](https://img.shields.io/badge/Appium-EE376D?style=for-the-badge&logo=appium&logoColor=white)
 ![Pywinauto](https://img.shields.io/badge/Pywinauto-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-
-###### Programming Languages
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
 ###### Testing Frameworks & Runners
 ![Jasmine](https://img.shields.io/badge/jasmine-%238A4182.svg?style=for-the-badge&logo=jasmine&logoColor=white) 
@@ -31,13 +55,33 @@ My experiences helped me solve complex problems in Software Testing - making me 
 ![SpecFlow](https://img.shields.io/badge/SpecFlow-3E4C7B?style=for-the-badge&logo=specflow&logoColor=white)
 ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white)
-###### IDE
+Rest-Assured · NUnit · XUnit · Chai · UFT · Silk Test
+
+### Platforms, Cloud & CI/CD
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
+![CircleCI](https://img.shields.io/badge/circleci-%23161616.svg?style=for-the-badge&logo=circleci&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+
+### Data & Messaging
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/Rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+Pulsar, Kestrel
+
+### Tooling
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white)
-![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![WebStorm](https://img.shields.io/badge/webstorm-143?style=for-the-badge&logo=webstorm&logoColor=white&color=black)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio%20-0078d7.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
+![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green)
+![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
+
+
 ###### Version Control
 ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) 
 
@@ -51,14 +95,17 @@ My experiences helped me solve complex problems in Software Testing - making me 
 
 
 
-| Project Name      | Description | 
-| :---:        |    :----   |  
-| [Automation Test Craftsperson Cypress](https://github.com/ShubhojitBhattacharjee/Automation_Test_Craftsperson_Cypress) | A Cypress-based test automation framework implementing a service-oriented Page Object Model (POM) for improved readability, reusability, and maintainability. It follows best practices like method chaining, clear separation of concerns, and getter-based element access to ensure robust, scalable UI test automation |
-| [Audio Video Broadcast](https://www.gotomeet.me/comminfra)     | Audio/Video Broadcast project is to provide seamless broadcast of a Webinar to third-party applications like YouTube, Facebook, and Amazon IVS, where role is to create Test Automation framework in typescript with Mocha and Chai as testing framework and assertion respectively. My task also includes deploying containerized servers onto a Kubernetes cluster managed by AWS Elastic Container Service for Kubernetes (EKS) as a part of test build in testing environments       | 
-| [Paya - Payment Processor Service](https://paya.com/)| I have created testing framework with Jasmine as BDD tool, created test automation framework for API from the scratch using Rest-Assured Java library, used cucumber as a BDD tool for API Automation testing framework|
-| [Publicis Sapient](https://www.publicissapient.com/) | I have on various projects shouldering responsibilities such as creating Page Object Model with Fluent Interface Test Automation Framework in JavaScript for Web-based application using ES6 classes, designed a test automation framework based on Fluent Interface in order to cater to client's requirements that Test cases should be readable like a book in Java with TestNG, automated SOAP and REST Web Services tests, enabled cross browser testing and Parallel Test Execution using Selenium WebDriver and TestNG |
-| [Tata Consultancy Services](https://www.tcs.com/) | I have created Test Automation Strategy, indentified and estimated the regression tests that can be automated, managed and groomed the resources and did knowledge transfer, automated regression test cases |
-| Discoverture Solutions India Pvt Ltd | Worked for a Prperty and Casualty Insurance Company where I performed requirements analysis, develop test scenario and test cases based on the Functional Design Specifications and logged and tracked defects in HP ALM |
+# Selected Work
+
+| Project | What I Built |
+| --- | --- |
+| **GenAI Test Automation Platform** — Sivisoft Solutions | Leading design of a GenAI product that uses an in-house LLM to generate automation frameworks for web, API, and desktop. Modular LLM agents produce framework architecture aligned to enterprise standards across Selenium, Playwright, Cypress, Robot Framework, and API stacks in Java, Python, TypeScript, and C#.Net — with TDD and BDD ecosystem support (TestNG, Cucumber, pytest, SpecFlow + NUnit, XUnit, Mocha, Jasmine). Implemented MCP for context preservation and consistency across generated components. |
+| [**Automation Test Craftsperson — Cypress**](https://github.com/ShubhojitBhattacharjee/Automation_Test_Craftsperson_Cypress) | A Cypress framework implementing a service-oriented Page Object Model. Method chaining, clear separation of concerns, and getter-based element access for readable, maintainable UI automation. |
+| **LogMeIn — Audio/Video Broadcast** | UI and API automation for webinar broadcast flows to third-party platforms (YouTube, Facebook, Amazon IVS). Cypress/JavaScript UI framework plus API tests against a simulated mock server; deployed containerized servers to AWS EKS as part of lower-environment test builds, integrated with CircleCI. |
+| **Paya — Payment Processor** | Extended automation architecture across merchant and admin applications and built API automation from scratch using pytest and Rest-Assured, applying OOP principles for reusability and maintainability. |
+| **Lloyds Bank — Open Banking** | Built a WebDriverIO + JavaScript Page Object Model framework from scratch using ES6 classes, plus a Java + Rest-Assured API framework with Cucumber BDD scenarios across both UI and API layers. |
+| **Fidelity Investments / Trade Automation Tool** | Developed Java libraries for Selenium automation, automated SOAP/REST services, and designed a fluent-interface style in Java/TestNG enabling readable test flows with parallel execution. |
+| **TCS — Banking & Insurance Programs** | Automation delivery across First Niagara Financials, Bank of America, Aviva UKGI, and NEST Provident Fund. Hybrid and UI solutions with Protractor, Jasmine, and QTP/UFT; owned regression strategy, failure analysis, and framework maintenance. |
 
 
 
