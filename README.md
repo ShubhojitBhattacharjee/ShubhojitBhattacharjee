@@ -55,7 +55,11 @@ Multi-agent workflow design · prompt engineering · LLM-guided code generation 
 ![SpecFlow](https://img.shields.io/badge/SpecFlow-3E4C7B?style=for-the-badge&logo=specflow&logoColor=white)
 ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white)
-![Rest Assured](https://img.shields.io/badge/Rest%20Assured-4B9B3B?style=for-the-badge&logoColor=white)· NUnit · XUnit · Chai · UFT · Silk Test
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logoColor=white)
+![Chai](https://img.shields.io/badge/Chai-A30701?style=for-the-badge&logo=chai&logoColor=white)
+![Rest Assured](https://img.shields.io/badge/Rest%20Assured-4B9B3B?style=for-the-badge&logoColor=white)
+![UFT](https://img.shields.io/badge/UFT%20One-0096D6?style=for-the-badge&logoColor=white)
+![Silk Test](https://img.shields.io/badge/Silk%20Test-00A3A1?style=for-the-badge&logoColor=white)
 
 ### Platforms, Cloud & CI/CD
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
