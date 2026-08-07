@@ -55,7 +55,7 @@ Multi-agent workflow design · prompt engineering · LLM-guided code generation 
 ![SpecFlow](https://img.shields.io/badge/SpecFlow-3E4C7B?style=for-the-badge&logo=specflow&logoColor=white)
 ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white)
-![REST Assured](rest-assured-logo-green.png)· NUnit · XUnit · Chai · UFT · Silk Test
+![REST Assured](https://github.com/rest-assured/rest-assured/blob/master/rest-assured-logo-green.png?raw=true))· NUnit · XUnit · Chai · UFT · Silk Test
 
 ### Platforms, Cloud & CI/CD
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
