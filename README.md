@@ -2,7 +2,7 @@
 
 ## Hi, I'm Shubhojit Bhattacharjee 👋
 
-**Senior AI Engineer · Agentic AI Systems · GenAI Test Automation Architect**
+**AI Quality Engineering & Agentic Automation Architect**
 
 15 years across quality engineering, automation, and framework design — currently building a **GenAI-driven multi-agent platform** that generates full test automation frameworks across web, API, and desktop, spanning multiple languages and tooling stacks.
 
